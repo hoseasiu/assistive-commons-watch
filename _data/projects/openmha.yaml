@@ -41,9 +41,9 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/HoerTech-gGmbH/openMHA
-  fetched_at: '2026-11-09T19:35:55.321479+00:00'
+  fetched_at: '2026-11-16T19:22:59.784650+00:00'
   latest_release_url: https://github.com/HoerTech-gGmbH/openMHA/releases/tag/v4.18.1
-  stars: 341
+  stars: 342
   forks: 98
   last_commit: 2026-08-05
   open_issues: 0

@@ -43,12 +43,12 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/daisy/MathCAT
-  fetched_at: '2026-11-09T19:35:21.201506+00:00'
+  fetched_at: '2026-11-16T19:22:22.780663+00:00'
   latest_release_url: https://github.com/daisy/MathCAT/releases/tag/latest
-  stars: 131
-  forks: 96
-  last_commit: 2026-11-08
-  open_issues: 144
+  stars: 132
+  forks: 100
+  last_commit: 2026-11-16
+  open_issues: 153
   open_prs: null
   issue_response_rate: 0.0
   release_in_last_year: true
