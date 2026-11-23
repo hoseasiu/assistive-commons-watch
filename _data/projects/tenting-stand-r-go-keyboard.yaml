@@ -43,11 +43,11 @@ ecosystem_links: {}
 sources:
 - platform: github
   url: https://github.com/makersmakingchange/Tenting-Stand-for-R-Go-Split-Keyboard
-  fetched_at: '2026-11-16T19:23:58.209422+00:00'
+  fetched_at: '2026-11-23T20:58:47.951432+00:00'
   latest_release_url: null
   stars: 1
   forks: 0
-  last_commit: 2025-04-12
+  last_commit: 2026-11-23
   open_issues: 1
   open_prs: null
   issue_response_rate: 0.0
@@ -66,4 +66,4 @@ health_score: null
 platform: []
 plain_language_description: null
 availability_score: 2.4
-momentum_score: 1.22
+momentum_score: 3.2

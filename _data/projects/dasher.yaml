@@ -48,9 +48,9 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/dasher-project/dasher
-  fetched_at: '2026-11-16T19:21:13.632339+00:00'
+  fetched_at: '2026-11-23T20:56:14.543019+00:00'
   latest_release_url: https://github.com/dasher-project/dasher/releases/tag/DASHER_5_0_0_beta
-  stars: 176
+  stars: 177
   forks: 49
   last_commit: 2020-04-20
   open_issues: 52

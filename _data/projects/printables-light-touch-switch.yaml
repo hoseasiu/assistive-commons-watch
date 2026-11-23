@@ -45,13 +45,13 @@ ecosystem_links: {}
 sources:
 - platform: printables
   url: https://www.printables.com/model/214268-light-touch-switch
-  fetched_at: '2026-11-16T19:23:25.538386+00:00'
+  fetched_at: '2026-11-23T20:58:20.509858+00:00'
   published_date: 2022-05-30
   last_updated: 2023-04-13
   likes: 40
   downloads: 247
   makes_count: 2
-  remixes_count: 1
+  remixes_count: 2
   comments: 4
   has_print_profile: false
   staff_pick: false

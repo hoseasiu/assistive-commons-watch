@@ -44,7 +44,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/cmauri/eviacam
-  fetched_at: '2026-11-16T19:21:22.962822+00:00'
+  fetched_at: '2026-11-23T20:56:23.950614+00:00'
   latest_release_url: null
   stars: 175
   forks: 44

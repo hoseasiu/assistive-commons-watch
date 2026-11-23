@@ -40,9 +40,9 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/pa11y/pa11y
-  fetched_at: '2026-11-16T19:23:14.069693+00:00'
+  fetched_at: '2026-11-23T20:58:10.126662+00:00'
   latest_release_url: https://github.com/pa11y/pa11y/releases/tag/10.0.0
-  stars: 4601
+  stars: 4603
   forks: 314
   last_commit: 2026-11-01
   open_issues: 63

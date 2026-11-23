@@ -45,7 +45,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/makersmakingchange/OpenAT-Joysticks
-  fetched_at: '2026-11-16T19:22:43.180207+00:00'
+  fetched_at: '2026-11-23T20:57:40.223410+00:00'
   latest_release_url: null
   stars: 9
   forks: 2

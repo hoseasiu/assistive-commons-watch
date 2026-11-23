@@ -39,7 +39,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/dkager/tolk
-  fetched_at: '2026-11-16T19:24:01.190389+00:00'
+  fetched_at: '2026-11-23T20:58:50.227289+00:00'
   latest_release_url: null
   stars: 106
   forks: 52

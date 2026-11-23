@@ -41,7 +41,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/mrdaly/ColorCode
-  fetched_at: '2026-11-16T19:21:07.233196+00:00'
+  fetched_at: '2026-11-23T20:56:08.692579+00:00'
   latest_release_url: null
   stars: 2
   forks: 1

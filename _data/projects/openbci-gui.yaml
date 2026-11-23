@@ -48,15 +48,15 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/OpenBCI/OpenBCI_GUI
-  fetched_at: '2026-11-16T19:22:49.983279+00:00'
+  fetched_at: '2026-11-23T20:57:46.745596+00:00'
   latest_release_url: https://github.com/OpenBCI/OpenBCI_GUI/releases/tag/v7.0.0-alpha1
-  stars: 983
-  forks: 328
+  stars: 986
+  forks: 330
   last_commit: 2025-03-31
   open_issues: 52
   open_prs: null
   issue_response_rate: 0.15
-  release_in_last_year: true
+  release_in_last_year: false
   readme_has_installation: true
   readme_has_usage: false
   readme_has_bom: false
@@ -71,4 +71,4 @@ health_score: null
 platform: []
 plain_language_description: null
 availability_score: 3.76
-momentum_score: 3.57
+momentum_score: 3.13

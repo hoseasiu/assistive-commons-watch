@@ -40,9 +40,9 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/m-r-s/hearingaid-prototype
-  fetched_at: '2026-11-16T19:21:51.641159+00:00'
+  fetched_at: '2026-11-23T20:56:50.601931+00:00'
   latest_release_url: null
-  stars: 136
+  stars: 137
   forks: 37
   last_commit: 2021-10-20
   open_issues: 13

@@ -42,7 +42,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/otsimo-archive/aac
-  fetched_at: '2026-11-16T19:23:11.771081+00:00'
+  fetched_at: '2026-11-23T20:58:08.143905+00:00'
   latest_release_url: null
   stars: 25
   forks: 9

@@ -40,9 +40,9 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/microsoft/accessibility-insights-web
-  fetched_at: '2026-11-16T19:20:44.994281+00:00'
+  fetched_at: '2026-11-23T20:55:47.427659+00:00'
   latest_release_url: https://github.com/microsoft/accessibility-insights-web/releases/tag/web%402.49.0
-  stars: 963
+  stars: 965
   forks: 185
   last_commit: 2026-11-03
   open_issues: 75

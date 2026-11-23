@@ -47,11 +47,11 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/cboard-org/cboard
-  fetched_at: '2026-11-16T19:21:02.658566+00:00'
+  fetched_at: '2026-11-23T20:56:04.287821+00:00'
   latest_release_url: https://github.com/cboard-org/cboard/releases/tag/1.42.5
-  stars: 769
-  forks: 298
-  last_commit: 2026-11-15
+  stars: 770
+  forks: 299
+  last_commit: 2026-11-18
   open_issues: 285
   open_prs: null
   issue_response_rate: 0.0
