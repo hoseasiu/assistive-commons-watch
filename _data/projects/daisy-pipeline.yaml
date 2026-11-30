@@ -43,7 +43,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/daisy/pipeline
-  fetched_at: '2026-11-23T20:56:11.203384+00:00'
+  fetched_at: '2026-11-30T22:04:00.372896+00:00'
   latest_release_url: null
   stars: 25
   forks: 23

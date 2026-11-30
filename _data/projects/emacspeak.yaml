@@ -41,7 +41,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/tvraman/emacspeak
-  fetched_at: '2026-11-23T20:56:18.184270+00:00'
+  fetched_at: '2026-11-30T22:04:07.157421+00:00'
   latest_release_url: https://github.com/tvraman/emacspeak/releases/tag/60.0
   stars: 287
   forks: 59

@@ -42,12 +42,12 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/ocrmypdf/OCRmyPDF
-  fetched_at: '2026-11-23T20:57:30.486310+00:00'
+  fetched_at: '2026-11-30T22:05:15.928982+00:00'
   latest_release_url: https://github.com/ocrmypdf/OCRmyPDF/releases/tag/v17.14.2
-  stars: 35380
-  forks: 2460
-  last_commit: 2026-11-16
-  open_issues: 70
+  stars: 35442
+  forks: 2471
+  last_commit: 2026-11-30
+  open_issues: 69
   open_prs: null
   issue_response_rate: 0.22
   release_in_last_year: true

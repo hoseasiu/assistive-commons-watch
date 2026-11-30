@@ -46,16 +46,16 @@ ecosystem_links:
 sources:
 - platform: github
   url: https://github.com/makersmakingchange/OpenAT-Switch-Latch
-  fetched_at: '2026-11-23T20:57:42.393251+00:00'
+  fetched_at: '2026-11-30T22:05:28.832266+00:00'
   latest_release_url: null
   stars: 2
   forks: 1
-  last_commit: 2026-01-12
+  last_commit: 2026-11-23
   open_issues: 5
   open_prs: null
   issue_response_rate: 0.5
   release_in_last_year: false
-  readme_has_installation: true
+  readme_has_installation: false
   readme_has_usage: true
   readme_has_bom: true
   release_artifact_present: false
@@ -65,9 +65,9 @@ sources:
   has_issue_templates: false
   license_spdx: null
 pdx: null
-health_tier: dormant
+health_tier: stable
 health_score: null
 platform: []
 plain_language_description: null
-availability_score: 3.36
-momentum_score: 2.03
+availability_score: 3.2
+momentum_score: 3.2

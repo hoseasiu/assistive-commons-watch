@@ -52,7 +52,7 @@ ecosystem_links:
 sources:
 - platform: github
   url: https://github.com/asterics/FLipMouse
-  fetched_at: '2026-11-23T20:56:35.476654+00:00'
+  fetched_at: '2026-11-30T22:04:23.769711+00:00'
   latest_release_url: https://github.com/asterics/FLipMouse/releases/tag/v3.6.2
   stars: 44
   forks: 9

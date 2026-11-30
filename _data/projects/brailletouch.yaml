@@ -41,10 +41,10 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/brailletouch/Brailletouch
-  fetched_at: '2026-11-23T20:56:01.638048+00:00'
+  fetched_at: '2026-11-30T22:03:50.559995+00:00'
   latest_release_url: https://github.com/brailletouch/Brailletouch/releases/tag/v0.0.0.2
   stars: 56
-  forks: 8
+  forks: 7
   last_commit: 2025-05-15
   open_issues: 1
   open_prs: null

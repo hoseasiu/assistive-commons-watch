@@ -48,7 +48,7 @@ ecosystem_links:
 sources:
 - platform: github
   url: https://github.com/makersmakingchange/Oak-Compact-Joystick
-  fetched_at: '2026-11-23T20:57:27.632561+00:00'
+  fetched_at: '2026-11-30T22:05:12.881707+00:00'
   latest_release_url: null
   stars: 5
   forks: 2

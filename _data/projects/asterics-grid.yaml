@@ -47,12 +47,12 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/asterics/Asterics-AAC
-  fetched_at: '2026-11-23T20:55:54.289163+00:00'
+  fetched_at: '2026-11-30T22:03:43.176583+00:00'
   latest_release_url: https://github.com/asterics/Asterics-AAC/releases/tag/release-2026-11-05-14.54/%2B0100
   stars: 128
-  forks: 74
-  last_commit: 2026-11-19
-  open_issues: 185
+  forks: 76
+  last_commit: 2026-11-24
+  open_issues: 186
   open_prs: null
   issue_response_rate: 0.73
   release_in_last_year: true

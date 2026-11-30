@@ -46,14 +46,14 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/neurobionics/opensourceleg
-  fetched_at: '2026-11-23T20:58:00.537631+00:00'
+  fetched_at: '2026-11-30T22:05:47.963432+00:00'
   latest_release_url: https://github.com/neurobionics/opensourceleg/releases/tag/opensourceleg-v3.5.0
   stars: 127
-  forks: 76
+  forks: 77
   last_commit: 2026-09-16
-  open_issues: 37
+  open_issues: 41
   open_prs: null
-  issue_response_rate: 0.0
+  issue_response_rate: null
   release_in_last_year: true
   readme_has_installation: true
   readme_has_usage: true
