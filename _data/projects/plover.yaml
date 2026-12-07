@@ -44,7 +44,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/opensteno/plover
-  fetched_at: '2026-11-30T22:06:04.687218+00:00'
+  fetched_at: '2026-12-07T22:36:01.803290+00:00'
   latest_release_url: https://github.com/opensteno/plover/releases/tag/v5.4.2
   stars: 2611
   forks: 313

@@ -38,7 +38,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/jeremydpotts/speakeasy-aac
-  fetched_at: '2026-11-30T22:06:26.578438+00:00'
+  fetched_at: '2026-12-07T22:36:20.819840+00:00'
   latest_release_url: null
   stars: 0
   forks: 0
@@ -65,4 +65,4 @@ plain_language_description: A free AAC app for phones and tablets that lets user
   communicate by tapping picture symbols. Fully customizable, works offline, and available
   on both iPhone and Android.
 availability_score: 1.64
-momentum_score: 1.66
+momentum_score: 1.22

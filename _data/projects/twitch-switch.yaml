@@ -48,7 +48,7 @@ ecosystem_links:
 sources:
 - platform: github
   url: https://github.com/makersmakingchange/Twitch-Switch
-  fetched_at: '2026-11-30T22:06:44.836484+00:00'
+  fetched_at: '2026-12-07T22:36:35.479129+00:00'
   latest_release_url: null
   stars: 0
   forks: 1

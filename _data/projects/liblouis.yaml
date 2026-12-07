@@ -41,12 +41,12 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/liblouis/liblouis
-  fetched_at: '2026-11-30T22:04:54.657965+00:00'
-  latest_release_url: https://github.com/liblouis/liblouis/releases/tag/v3.39.0
-  stars: 358
+  fetched_at: '2026-12-07T22:35:01.579196+00:00'
+  latest_release_url: https://github.com/liblouis/liblouis/releases/tag/v3.40.0
+  stars: 362
   forks: 275
-  last_commit: 2026-11-30
-  open_issues: 297
+  last_commit: 2026-12-03
+  open_issues: 321
   open_prs: null
   issue_response_rate: 0.0
   release_in_last_year: true
