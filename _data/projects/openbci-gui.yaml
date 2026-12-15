@@ -48,7 +48,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/OpenBCI/OpenBCI_GUI
-  fetched_at: '2026-12-07T22:35:35.148377+00:00'
+  fetched_at: '2026-12-15T06:16:33.721483+00:00'
   latest_release_url: https://github.com/OpenBCI/OpenBCI_GUI/releases/tag/v7.0.0-alpha1
   stars: 991
   forks: 330

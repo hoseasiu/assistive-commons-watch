@@ -44,10 +44,10 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/cmauri/eviacam
-  fetched_at: '2026-12-07T22:34:23.473252+00:00'
+  fetched_at: '2026-12-15T06:15:17.188700+00:00'
   latest_release_url: null
   stars: 175
-  forks: 44
+  forks: 45
   last_commit: 2022-11-09
   open_issues: 30
   open_prs: null

@@ -38,7 +38,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/jeremydpotts/speakeasy-aac
-  fetched_at: '2026-12-07T22:36:20.819840+00:00'
+  fetched_at: '2026-12-15T06:17:22.696426+00:00'
   latest_release_url: null
   stars: 0
   forks: 0

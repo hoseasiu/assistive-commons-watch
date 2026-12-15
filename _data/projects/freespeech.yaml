@@ -42,7 +42,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/Merkie/freespeech
-  fetched_at: '2026-12-07T22:34:39.034874+00:00'
+  fetched_at: '2026-12-15T06:15:34.065206+00:00'
   latest_release_url: https://github.com/Merkie/freespeech/releases/tag/0.0.0.1
   stars: 594
   forks: 76

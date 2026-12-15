@@ -44,10 +44,10 @@ ecosystem_links:
 sources:
 - platform: github
   url: https://github.com/makersmakingchange/Shrub-Hub
-  fetched_at: '2026-12-07T22:36:16.481023+00:00'
+  fetched_at: '2026-12-15T06:17:18.412673+00:00'
   latest_release_url: null
   stars: 6
-  forks: 3
+  forks: 4
   last_commit: 2026-03-26
   open_issues: 5
   open_prs: null

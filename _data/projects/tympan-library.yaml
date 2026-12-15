@@ -43,10 +43,10 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/Tympan/Tympan_Library
-  fetched_at: '2026-12-07T22:36:37.989512+00:00'
+  fetched_at: '2026-12-15T06:17:40.990606+00:00'
   latest_release_url: https://github.com/Tympan/Tympan_Library/releases/tag/v3.2.1
-  stars: 154
-  forks: 44
+  stars: 156
+  forks: 43
   last_commit: 2026-09-30
   open_issues: 31
   open_prs: null

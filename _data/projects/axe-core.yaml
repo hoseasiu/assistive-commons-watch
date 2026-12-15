@@ -40,14 +40,14 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/dequelabs/axe-core
-  fetched_at: '2026-12-07T22:34:02.310357+00:00'
+  fetched_at: '2026-12-15T06:14:53.240215+00:00'
   latest_release_url: https://github.com/dequelabs/axe-core/releases/tag/v4.14.1
-  stars: 7991
-  forks: 1025
-  last_commit: 2026-12-05
-  open_issues: 512
+  stars: 8024
+  forks: 1033
+  last_commit: 2026-12-14
+  open_issues: 526
   open_prs: null
-  issue_response_rate: 0.29
+  issue_response_rate: 0.0
   release_in_last_year: true
   readme_has_installation: true
   readme_has_usage: false

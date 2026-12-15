@@ -44,7 +44,7 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/Gueopic/App
-  fetched_at: '2026-12-07T22:34:44.483243+00:00'
+  fetched_at: '2026-12-15T06:15:39.669077+00:00'
   latest_release_url: null
   stars: 5
   forks: 0

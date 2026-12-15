@@ -44,9 +44,9 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/google/project-gameface
-  fetched_at: '2026-12-07T22:36:08.078079+00:00'
+  fetched_at: '2026-12-15T06:17:09.514112+00:00'
   latest_release_url: https://github.com/google/project-gameface/releases/tag/v0.3.33
-  stars: 632
+  stars: 633
   forks: 97
   last_commit: 2024-05-15
   open_issues: 41

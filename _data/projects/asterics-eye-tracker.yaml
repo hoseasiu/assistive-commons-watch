@@ -43,9 +43,9 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/asterics/eye-lcos-tracker
-  fetched_at: '2026-12-07T22:33:56.332022+00:00'
+  fetched_at: '2026-12-15T06:14:47.294174+00:00'
   latest_release_url: null
-  stars: 12
+  stars: 13
   forks: 1
   last_commit: 2026-06-01
   open_issues: 0

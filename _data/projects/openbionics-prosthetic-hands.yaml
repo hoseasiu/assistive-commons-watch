@@ -45,9 +45,9 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/OpenBionics/Prosthetic-Hands
-  fetched_at: '2026-12-07T22:35:37.653974+00:00'
+  fetched_at: '2026-12-15T06:16:36.406586+00:00'
   latest_release_url: null
-  stars: 196
+  stars: 195
   forks: 59
   last_commit: 2018-02-10
   open_issues: 15

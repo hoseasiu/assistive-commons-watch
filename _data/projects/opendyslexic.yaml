@@ -42,9 +42,9 @@ documentation_languages:
 sources:
 - platform: github
   url: https://github.com/antijingoist/opendyslexic
-  fetched_at: '2026-12-07T22:35:39.854611+00:00'
+  fetched_at: '2026-12-15T06:16:39.001829+00:00'
   latest_release_url: https://github.com/antijingoist/opendyslexic/releases/tag/v0.91.12
-  stars: 797
+  stars: 796
   forks: 46
   last_commit: 2025-08-11
   open_issues: 46
